@@ -1,9 +1,9 @@
 <a href="https://yassine-azzouz-portfolio.netlify.app/"><img src="assets/header.webp" width="100%" alt="Yassine Azzouz, AI Engineer based in France. I build LLM agents, MCP servers and the software around them." /></a>
 
 <p>
-  <a href="https://yassine-azzouz-portfolio.netlify.app/"><img src="assets/link-portfolio.webp" height="38" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/yassine-azzouz-dev/"><img src="assets/link-linkedin.webp" height="38" alt="LinkedIn" /></a>
-  <a href="mailto:yassine.azzouz.dev@gmail.com"><img src="assets/link-email.webp" height="38" alt="Email" /></a>
+  <a href="https://yassine-azzouz-portfolio.netlify.app/"><img src="assets/link-portfolio.svg" height="38" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/yassine-azzouz-dev/"><img src="assets/link-linkedin.svg" height="38" alt="LinkedIn" /></a>
+  <a href="mailto:yassine.azzouz.dev@gmail.com"><img src="assets/link-email.svg" height="38" alt="Email" /></a>
 </p>
 
 <br />
@@ -11,10 +11,10 @@
 ## Selected work
 
 <p>
-  <a href="https://github.com/yassineazouz/portfolio-analytics-engine"><img src="assets/portfolio-analytics.webp" width="410" alt="Portfolio Analytics: a finance agent in Python, LangChain and FastAPI. View the source." /></a>
-  <a href="https://yassine-azzouz-portfolio.netlify.app/#work"><img src="assets/agent-code-review.webp" width="410" alt="AgentCodeReview: an MCP server that reviews pull requests with OpenAI or local models. C# and .NET, private source." /></a>
-  <a href="https://yassine-azzouz-portfolio.netlify.app/#work"><img src="assets/azure-devops-mcp.webp" width="410" alt="Azure DevOps MCP: connects AI clients to work items, pull requests and pipelines. C# and .NET, private source." /></a>
-  <a href="https://yassine-azzouz-portfolio.netlify.app/#work"><img src="assets/querycore.webp" width="410" alt="QueryCore: a search engine combining keyword ranking and vector search. C++17 and pgvector, private source." /></a>
+  <a href="https://github.com/yassineazouz/portfolio-analytics-engine"><img src="assets/portfolio-analytics.svg" width="410" alt="Portfolio Analytics: a finance agent in Python, LangChain and FastAPI. View the source." /></a>
+  <a href="https://yassine-azzouz-portfolio.netlify.app/#work"><img src="assets/agent-code-review.svg" width="410" alt="AgentCodeReview: an MCP server that reviews pull requests with OpenAI or local models. C# and .NET, private source." /></a>
+  <a href="https://yassine-azzouz-portfolio.netlify.app/#work"><img src="assets/azure-devops-mcp.svg" width="410" alt="Azure DevOps MCP: connects AI clients to work items, pull requests and pipelines. C# and .NET, private source." /></a>
+  <a href="https://yassine-azzouz-portfolio.netlify.app/#work"><img src="assets/querycore.svg" width="410" alt="QueryCore: a search engine combining keyword ranking and vector search. C++17 and pgvector, private source." /></a>
 </p>
 
 <br />
@@ -54,4 +54,4 @@
 
 <br />
 
-<a href="mailto:yassine.azzouz.dev@gmail.com"><img src="assets/contact.webp" width="100%" alt="Let's talk: yassine.azzouz.dev@gmail.com" /></a>
+<a href="mailto:yassine.azzouz.dev@gmail.com"><img src="assets/contact.svg" width="100%" alt="Let's talk: yassine.azzouz.dev@gmail.com" /></a>
