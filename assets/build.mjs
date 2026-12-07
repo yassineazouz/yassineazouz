@@ -70,7 +70,7 @@ const pill = (label, on) => `<div class="pill ${on ? 'on' : ''}">${label}${icon(
 const images = {
   header,
   'portfolio-analytics': card({ type: 'AI agent', title: 'Portfolio Analytics', text: 'Financial data, in conversation.<br>Python, LangChain, FastAPI.', flow: ['Question', 'LangChain agent', 'Financial insights'], art: '<path d="M3 3v16a2 2 0 0 0 2 2h16M19 9l-5 5-4-4-3 3"/>', open: true }),
-  'agent-code-review': card({ type: 'MCP', title: 'AgentCodeReview', text: 'AI review, with the code’s context intact.<br>C#, .NET, OpenAI, Claude.', flow: ['Pull request', 'LLM + Roslyn', 'Inline review'], art: '<circle cx="18" cy="18" r="3"/><circle cx="6" cy="6" r="3"/><path d="M13 6h3a2 2 0 0 1 2 2v7M6 9v12"/>' }),
+  'agent-code-review': card({ type: 'MCP', title: 'AgentCodeReview', text: 'AI review, with the code’s context intact.<br>C#, .NET, OpenAI, Roslyn.', flow: ['Pull request', 'LLM + Roslyn', 'Inline review'], art: '<circle cx="18" cy="18" r="3"/><circle cx="6" cy="6" r="3"/><path d="M13 6h3a2 2 0 0 1 2 2v7M6 9v12"/>' }),
   'azure-devops-mcp': card({ type: 'MCP', title: 'Azure DevOps MCP', text: 'Your delivery workflow, in the conversation.<br>C#, .NET.', flow: ['AI client', 'MCP server', 'Azure DevOps'], art: '<rect width="8" height="8" x="3" y="3" rx="2"/><path d="M7 11v4a2 2 0 0 0 2 2h4"/><rect width="8" height="8" x="13" y="13" rx="2"/>' }),
   querycore: card({ type: 'AI search', title: 'QueryCore', text: 'Keyword precision, semantic retrieval.<br>C++17, TF-IDF, pgvector.', flow: ['Query', 'TF-IDF + vectors', 'Ranked results'], art: '<circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>' }),
   'link-portfolio': pill('Portfolio', true),

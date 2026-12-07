@@ -12,7 +12,7 @@
 
 <p>
   <a href="https://github.com/yassineazouz/portfolio-analytics-engine"><img src="assets/portfolio-analytics.webp" width="410" alt="Portfolio Analytics: a finance agent in Python, LangChain and FastAPI. View the source." /></a>
-  <a href="https://yassine-azzouz-portfolio.netlify.app/#work"><img src="assets/agent-code-review.webp" width="410" alt="AgentCodeReview: an MCP server that reviews pull requests with OpenAI, Claude or local models. C# and .NET, private source." /></a>
+  <a href="https://yassine-azzouz-portfolio.netlify.app/#work"><img src="assets/agent-code-review.webp" width="410" alt="AgentCodeReview: an MCP server that reviews pull requests with OpenAI or local models. C# and .NET, private source." /></a>
   <a href="https://yassine-azzouz-portfolio.netlify.app/#work"><img src="assets/azure-devops-mcp.webp" width="410" alt="Azure DevOps MCP: connects AI clients to work items, pull requests and pipelines. C# and .NET, private source." /></a>
   <a href="https://yassine-azzouz-portfolio.netlify.app/#work"><img src="assets/querycore.webp" width="410" alt="QueryCore: a search engine combining keyword ranking and vector search. C++17 and pgvector, private source." /></a>
 </p>
@@ -21,7 +21,7 @@
 
 ## Expertise
 
-**AI** &nbsp; `LLM agents` `MCP` `LangChain` `OpenAI` `Claude` `Vector search`
+**AI** &nbsp; `LLM agents` `Multi-agent` `MCP` `Semantic Kernel` `Microsoft Agent Framework` `Microsoft.Extensions.AI` `LangChain` `OpenAI` `Vector search`
 
 **Languages** &nbsp; `Python` `C#` `C++` `TypeScript`
 
