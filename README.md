@@ -1,137 +1,57 @@
-<!-- ═══════════════════════════════════════════════════════════ -->
-<!--                    YASSINE AZZOUZ — README                 -->
-<!--                  theme: neon dev terminal                  -->
-<!-- ═══════════════════════════════════════════════════════════ -->
+<a href="https://yassine-azzouz-portfolio.netlify.app/"><img src="assets/header.webp" width="100%" alt="Yassine Azzouz, AI Engineer based in France. I build LLM agents, MCP servers and the software around them." /></a>
 
-<div align="center">
+<p>
+  <a href="https://yassine-azzouz-portfolio.netlify.app/"><img src="assets/link-portfolio.webp" height="38" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/yassine-azzouz-dev/"><img src="assets/link-linkedin.webp" height="38" alt="LinkedIn" /></a>
+  <a href="mailto:yassine.azzouz.dev@gmail.com"><img src="assets/link-email.webp" height="38" alt="Email" /></a>
+</p>
 
-<!-- ░░ HERO ░░ -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:04010e,40:a855f7,100:06b6d4&height=210&section=header&text=Yassine%20Azzouz&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=34&desc=%7B%20Full%20Stack%20Developer%20%7D&descAlignY=54&descSize=20&descColor=c4b5fd" width="100%"/>
+<br />
 
-<!-- ░░ TYPING ░░ -->
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&pause=1000&color=A855F7&center=true&vCenter=true&width=620&lines=const+dev+%3D+Full+Stack+Developer;Building+web+apps+from+front+to+back;React+%2B+Node.js+%2B+Spring+Boot;Clean%2C+scalable+%26+user-friendly+code+%F0%9F%9A%80" alt="Typing SVG"/>
-</a>
+## Selected work
 
-<br/>
+<p>
+  <a href="https://github.com/yassineazouz/portfolio-analytics-engine"><img src="assets/portfolio-analytics.webp" width="410" alt="Portfolio Analytics: a finance agent in Python, LangChain and FastAPI. View the source." /></a>
+  <a href="https://yassine-azzouz-portfolio.netlify.app/#work"><img src="assets/agent-code-review.webp" width="410" alt="AgentCodeReview: an MCP server that reviews pull requests with OpenAI, Claude or local models. C# and .NET, private source." /></a>
+  <a href="https://yassine-azzouz-portfolio.netlify.app/#work"><img src="assets/azure-devops-mcp.webp" width="410" alt="Azure DevOps MCP: connects AI clients to work items, pull requests and pipelines. C# and .NET, private source." /></a>
+  <a href="https://yassine-azzouz-portfolio.netlify.app/#work"><img src="assets/querycore.webp" width="410" alt="QueryCore: a search engine combining keyword ranking and vector search. C++17 and pgvector, private source." /></a>
+</p>
 
-<!-- ░░ SOCIAL ░░ -->
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%23a855f7.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/yassine-azzouz)
-[![Gmail](https://img.shields.io/badge/Email-%23ec4899.svg?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yassine.azzouz.dev@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-%2306b6d4.svg?style=for-the-badge&logo=vercel&logoColor=white)](https://yassineazouz.dev)
-&nbsp;
-![Profile Views](https://komarev.com/ghpvc/?username=yassineazouz&color=a855f7&style=for-the-badge&label=VIEWS)
+<br />
 
-</div>
+## Expertise
 
-<br/>
+**AI** &nbsp; `LLM agents` `MCP` `LangChain` `OpenAI` `Claude` `Vector search`
 
-## `~/whoami`
+**Languages** &nbsp; `Python` `C#` `C++` `TypeScript`
 
-```ts
-const yassine = {
-  role      : "Full Stack Developer",
-  education : "Computer Engineering — Université Paris-Saclay",
-  frontend  : ["React", "TypeScript", "SASS"],
-  backend   : ["Node.js", "Express", "Spring Boot"],
-  databases : ["PostgreSQL", "MongoDB", "Firebase"],
-  contact   : "yassine.azzouz.dev@gmail.com",
-};
-```
+**Backend** &nbsp; `FastAPI` `.NET` `Node.js` `PostgreSQL` `pgvector`
 
-> **What sets me apart —** building **end-to-end** web applications, from the React front-end to the backend API, with real care for code quality and user experience.
+**Frontend** &nbsp; `React` `Next.js` `Tailwind CSS`
 
-<br/>
+**Tools** &nbsp; `Docker` `Git` `GitHub Actions` `Linux`
 
-## `~/stack`
+<br />
 
-<div align="center">
+## Journey
 
-**Frontend**
+`2025 – 2027` &nbsp; **EPITA** · Computer engineering, Paris
 
-<img src="https://skillicons.dev/icons?i=react,ts,js,html,css,sass&theme=dark&perline=6" />
+`2024 – 2025` &nbsp; **UVSQ** · Computer engineering, Versailles
 
-**Backend**
+`2024` &nbsp; **ETS** · Full stack intern. Real-time monitoring and remote control dashboard with React, Node.js and WebSocket.
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,java,spring,sequelize&theme=dark&perline=5" />
+`2022` &nbsp; **Dawaya** · Full stack intern. Healthcare platform with React, Node.js, Firebase and live geolocation.
 
-**Databases**
+<br />
 
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,firebase&theme=dark&perline=3" />
-
-**Tools & Workflow**
-
-<img src="https://skillicons.dev/icons?i=docker,git,gitlab,linux,postman&theme=dark&perline=5" />
-
-</div>
-
-<br/>
-
-## `~/projects`
-
-<div align="center">
-
-| | Project | Stack | Highlights |
-|:-:|---------|-------|------------|
-| 🧠 | **[Inventory Manager](https://github.com/yassineazouz/Inventory-manager-app)** | `React` · `Node.js` · `PostgreSQL` · `Sequelize` | Real-time stock management · REST API · dashboard |
-| 📋 | **[To-Do List App](https://github.com/yassineazouz/TodoList)** | `React` · `Spring Boot` · `MongoDB` | Full CRUD · authentication · responsive UI |
-| 🌐 | **[Personal Portfolio](https://yassineazouz.dev)** | `React` · `TypeScript` · `CSS` | Showcase of projects & skills |
-
-</div>
-
-<br/>
-
-## `~/experience`
-
-<table>
-<tr>
-<td width="110" align="center"><b>2024</b><br/><sub>💻</sub></td>
-<td>
-
-**Full Stack Developer Intern — ETS**
-<br/>Built a full-stack web dashboard for real-time monitoring & remote control · developed the React front-end and the Node.js REST API + WebSocket data flow.
-
-</td>
-</tr>
-<tr>
-<td width="110" align="center"><b>2022</b><br/><sub>🌐</sub></td>
-<td>
-
-**Full Stack Developer Intern — Dawaya**
-<br/>Developed features on a healthcare web platform (React + Node.js) · implemented real-time geolocation with the Google Maps API & Firebase Realtime DB.
-
-</td>
-</tr>
-</table>
-
-<br/>
-
-## `~/stats`
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=yassineazouz&bg_color=04010e&color=c4b5fd&line=a855f7&point=06b6d4&area_color=a855f7&area=true&hide_border=true&custom_title=Contribution%20Activity" width="100%" />
-
-</div>
-
-<!-- ░░ ANIMATED CONTRIBUTION SNAKE ░░ -->
-<div align="center">
+## Activity
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yassineazouz/yassineazouz/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/yassineazouz/yassineazouz/output/github-contribution-grid-snake.svg" />
-  <img alt="contribution snake animation" src="https://raw.githubusercontent.com/yassineazouz/yassineazouz/output/github-contribution-grid-snake.svg" width="100%" />
+  <img src="https://raw.githubusercontent.com/yassineazouz/yassineazouz/output/github-contribution-grid-snake.svg" width="100%" alt="Animated view of my GitHub contributions" />
 </picture>
 
-</div>
+<br />
 
-<br/>
-
-<div align="center">
-
-<!-- ░░ FOOTER ░░ -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,60:a855f7,100:04010e&height=120&section=footer"/>
-
-<sub>💬 Let's build something — yassine.azzouz.dev@gmail.com</sub>
-
-</div>
+<a href="mailto:yassine.azzouz.dev@gmail.com"><img src="assets/contact.webp" width="100%" alt="Let's talk: yassine.azzouz.dev@gmail.com" /></a>
