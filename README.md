@@ -19,7 +19,7 @@
 
 <br />
 
-## Expertise
+## Tech stack
 
 **AI** &nbsp; `LLM agents` `Multi-agent` `MCP` `Semantic Kernel` `Microsoft Agent Framework` `Microsoft.Extensions.AI` `LangChain` `OpenAI` `Vector search`
 
