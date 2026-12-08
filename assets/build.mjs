@@ -67,7 +67,7 @@ body{background:transparent;color:#ededea;font-family:"DM Sans";-webkit-font-smo
 
 const dots = `<svg class="dots" width="380" height="226" stroke="#2a2a2a" stroke-width="2" stroke-linecap="round"><path d="${Array.from({ length: 170 }, (_, i) => `M${14 + (i % 17) * 22} ${14 + Math.floor(i / 17) * 22}h.01`).join('')}"/></svg>`;
 
-const header = `<div class="panel header"><div class="bar"><span class="mark">yassine.</span><span class="status"><i></i>AI Engineer</span></div><div class="room"></div>
+const header = `<div class="panel header"><div class="bar"><span class="mark">yassine.</span><span class="status"><i></i>Applied AI Engineer</span></div><div class="room"></div>
 <div class="text"><div class="eyebrow">Based in France</div><h1>Yassine Azzouz</h1><p>I build LLM agents, MCP servers<br>and the software around them.</p></div></div>`;
 
 const card = ({ type, title, text, flow, art, open }) => `<div class="panel card"><div class="art">${dots}<div class="node">${flow[0]}</div><div class="wire"></div><div class="node core">${icon(art, 18)}${flow[1]}</div><div class="wire"></div><div class="node">${flow[2]}</div></div>

@@ -1,4 +1,4 @@
-<a href="https://yassine-azzouz-portfolio.netlify.app/"><img src="assets/header.webp" width="100%" alt="Yassine Azzouz, AI Engineer based in France. I build LLM agents, MCP servers and the software around them." /></a>
+<a href="https://yassine-azzouz-portfolio.netlify.app/"><img src="assets/header.webp" width="100%" alt="Yassine Azzouz, Applied AI Engineer based in France. I build LLM agents, MCP servers and the software around them." /></a>
 
 <p>
   <a href="https://yassine-azzouz-portfolio.netlify.app/"><img src="assets/link-portfolio.svg" height="38" alt="Portfolio" /></a>
